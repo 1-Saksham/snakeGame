@@ -1,6 +1,8 @@
 # snakeGame
 A Snake Game built entirely in C, featuring structures, pointers, dynamic memory allocation, 2D arrays, and file handling. With multiple difficulty levels, collision detection, scoring, and saved high scores.
 
+https://github.com/user-attachments/assets/b8b18071-f9fb-48ae-9214-4de6572c3a47
+
 ## Libraries Used
 
 
